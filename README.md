@@ -21,7 +21,8 @@ Email Me 👉 ✉️ **krishnaagarwalda@gmail.com**
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=Krishna112516&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=Krishna112516&theme=radical&no-frame=false&no-bg=true&margin-w=4)
+
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Krishna112516&theme=flat&no-frame=true&margin-w=5)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
