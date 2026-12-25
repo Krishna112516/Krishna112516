@@ -22,7 +22,7 @@ Email Me 👉 ✉️ **krishnaagarwalda@gmail.com**
 
 ## 🏆 GitHub Trophies
 
-![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Krishna112516&theme=flat&no-frame=true&margin-w=5)
+[![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Krishna112516&theme=flat&no-frame=true)](https://github.com/ryo-ma/github-profile-trophy)
 
 ### ✍️ Random Dev Quote
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
